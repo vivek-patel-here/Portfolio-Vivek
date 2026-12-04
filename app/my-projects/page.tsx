@@ -32,6 +32,11 @@ function ProjectFrame() {
       imgSrc: "/project4.png",
       Link: "https://collab-canvas-lyart.vercel.app/",
     },
+    {
+      title: "Low Level System Design",
+      imgSrc: "/project5.png",
+      Link: "https://github.com/vivek-patel-here/Low-Level-System-Design-Code",
+    },
   ]
 
   return (
