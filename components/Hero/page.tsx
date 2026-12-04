@@ -70,7 +70,7 @@ function Hero() {
                     Software Developer
                 </p>
                 <span className="text-xs text-start text-secondary rotate-270 ">
-                    2026
+                    2027
                 </span>
             </div>
 
@@ -78,17 +78,17 @@ function Hero() {
                 <div className='flex-1 h-full  flex flex-col items-center justify-around'>
                     <div className='w-full md:pl-15 flex items-center  justify-left h-fit gap-3'>
                         <div className='flex w-1/3 flex-col gap-2  '>
-                            <h1 className='text-3xl md:text-5xl  text-dark'>+<CountUp end={1000} /></h1>
+                            <h1 className='text-3xl md:text-5xl  text-dark'><CountUp end={1200} />+</h1>
                             <p className='text-secondary text-xs '>LeetCode Problems Solved</p>
                         </div>
 
                         <div className='flex w-1/3 flex-col gap-2  '>
-                            <h1 className='text-3xl md:text-5xl  text-dark'>+<CountUp end={1800} /></h1>
+                            <h1 className='text-3xl md:text-5xl  text-dark'><CountUp end={1800} />+</h1>
                             <p className='text-secondary text-xs '>contest Rating</p>
                         </div>
                     </div>
                     <div className=' h-4/10 w-full md:pl-5 flex flex-col items-center justify-center' ref={ref3}>
-                        <h1 className=' text-7xl md:text-[25vh]/[23vh]  tracking-widest'>Hello</h1>
+                        <h1 className=' text-7xl md:text-[25vh]/[23vh]  tracking-widest'>Hello...</h1>
                         <p className=' flex text-md w-8/10 justify-start h-fit items-center'><Minus size={50} strokeWidth={1} /> It's Vivek Patel a Software Developer</p>
                     </div>
 
@@ -98,7 +98,6 @@ function Hero() {
                     </div>
 
                 </div>
-                {/* <img src="/vivek2.png" alt="" className='w-1/2 ' /> */}
                 <div className="bg-[url(/vivek2.png)] h-9/10 w-1/2 bg-no-repeat bg-cover bg-position-[center_top_3rem] hidden lg:block" ref={ref2}></div>
             </div>
         </div>
