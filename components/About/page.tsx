@@ -12,50 +12,43 @@ import {
 function DraggableCardDemo() {
   const items = [
     {
-      title: "Tyler Durden",
-      image:
-        "https://images.unsplash.com/photo-1732310216648-603c0255c000?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      title: "Data",
+      image:"/image3.png",
       className: "absolute top-10 left-[20%] rotate-[-5deg]",
     },
     {
-      title: "The Narrator",
-      image:
-        "https://images.unsplash.com/photo-1697909623564-3dae17f6c20b?q=80&w=2667&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      title: "Software",
+      image:"/image2.png",
       className: "absolute top-40 left-[25%] rotate-[-7deg]",
     },
-    {
-      title: "Iceland",
-      image:
-        "https://images.unsplash.com/photo-1501854140801-50d01698950b?q=80&w=2600&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+     {
+      title: "Programming",
+      image:"/image4.png",
       className: "absolute top-5 left-[40%] rotate-[8deg]",
     },
     {
-      title: "Japan",
-      image:
-        "https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=3648&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      className: "absolute top-32 left-[55%] rotate-[10deg]",
+        title: "Workspace",
+        image:"/image5.png",
+       className: "absolute top-32 left-[55%] rotate-[10deg]",
     },
     {
-      title: "Norway",
-      image:
-        "https://images.unsplash.com/photo-1421789665209-c9b2a435e3dc?q=80&w=3542&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      className: "absolute top-20 right-[35%] rotate-[2deg]",
+        title: "SP L1 @Infosys",
+        image:"/image7.png",
+        className: "absolute top-20 right-[35%] rotate-[2deg]",
     },
     {
-      title: "New Zealand",
-      image:
-        "https://images.unsplash.com/photo-1505142468610-359e7d316be0?q=80&w=3070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      className: "absolute top-24 left-[45%] rotate-[-7deg]",
+        title: "NSUT ❤️",
+        image:"/image6.png",
+        className: "absolute top-24 left-[45%] rotate-[-7deg]",
     },
     {
-      title: "Canada",
-      image:
-        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=2560&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-      className: "absolute top-8 left-[30%] rotate-[4deg]",
+        title: "Developer",
+        image:"/Image8.png",
+        className: "absolute top-8 left-[30%] rotate-[4deg]",
     },
   ];
   return (
-    <DraggableCardContainer className="relative flex h-full flex-1 items-center justify-center overflow-clip">
+    <DraggableCardContainer className="relative md:flex h-full flex-1 items-center justify-center overflow-clip hidden">
       <p className="absolute top-1/2 mx-auto max-w-sm -translate-y-3/4 text-center text-2xl font-black text-neutral-400 md:text-4xl dark:text-neutral-800">
         Building ideas into scalable digital experiences.
       </p>
@@ -127,7 +120,7 @@ function About() {
         <div className='h-fit min-h-screen w-screen bg-light flex items-center justify-around py-5 flex-col gap-5' ref={context.aboutRef}>
             <h1 className='text-5xl w-9/10 text-dark '>A little bit about me</h1>
             <div className='h-[80vh] w-9/10 flex rounded-2xl gap-10 '>
-                <div className='w-4/10 flex flex-col justify-around text-justify'>
+                <div className='w-full md:w-4/10 flex flex-col justify-around text-justify'>
                     <p ref={ref1}>
                         I am a Computer Science undergraduate at <span className='font-semibold'>Netaji Subhas University of Technology (NSUT), Delhi</span>, passionate about building scalable, efficient, and user-centric software applications. My primary interests lie in full-stack development, software engineering, and designing solutions to real-world problems.
                     </p>
