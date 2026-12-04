@@ -43,7 +43,7 @@ function DraggableCardDemo() {
     },
     {
         title: "Developer",
-        image:"/Image8.png",
+        image:"/image8.png",
         className: "absolute top-8 left-[30%] rotate-[4deg]",
     },
   ];
